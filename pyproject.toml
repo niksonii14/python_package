@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "temperature_sensor_calibration"
+version = "0.0.6"
+authors = [
+  { name="Nikhil Soni", email="nikhilsoni14022004@google.com" },
+]
+
+description = "A small example package"
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+dependencies = [
+  "numpy",
+  "matplotlib"
+]
+
+[project.scripts]
+sensor-calibrate = "temperature_sensor_calibration.cli:main"
+
+
+
+[project.urls]
+Homepage = "https://github.com/niksonii14/Temperature_sensor_calibration"
+Issues = "https://github.com/niksonii14/Temperature_sensor_calibration/issues"
